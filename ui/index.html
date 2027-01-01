@@ -1,0 +1,343 @@
+<!doctype html><html lang="zh"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第二人生 · SECOND LIFE</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5ee;color:#173c35;margin:0;font:15px/1.65 "Microsoft YaHei",sans-serif}header,nav,main{max-width:1160px;margin:auto;padding:0 24px}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{height:86px}strong{font-size:22px;letter-spacing:2px}small,.ey{font:bold 12px/1.6 Arial,sans-serif;letter-spacing:1.6px;color:#637b71}nav{justify-content:start;border-bottom:1px solid #d2d9cb;gap:5px}button{font:inherit;font-weight:600;cursor:pointer;border:0;color:inherit;background:#edf0e6;border-radius:9px;padding:10px 18px}button:hover{filter:brightness(.94)}nav button{background:none;border-radius:0;padding:13px 19px}nav .on{border-bottom:3px solid #154a3d}main{margin:24px auto 70px}.hero,section{padding:24px 28px;background:#fff;border-radius:18px;border:1px solid #e2e5db;margin-bottom:18px}.hero{position:relative;overflow:hidden;background:#123f35;color:white;padding:29px 32px}.hero .ey{color:#d4ea66}h1{font-size:33px;margin:6px 0}h2{font-size:20px;margin:0 0 14px}p{margin:8px 0 16px}.hero p{color:#e4efe9;margin:0;width:68%}.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:18px}.grid section{min-width:0}input,textarea,select{width:100%;font:inherit;color:inherit;padding:10px;border:1px solid #cdd7cb;border-radius:8px;background:#fbfcf7}label{display:block;color:#596c61;font-size:14px;margin-bottom:12px;flex:1}textarea{resize:vertical}input[type=checkbox]{width:auto;accent-color:green} .go{background:#184e40;color:white}.lime{background:#d4ea66}.warn{background:#ffecdc;color:#964b21;padding:12px;border-radius:10px;margin:10px 0}.tag{background:#e8f3d9;color:#2b5c37;padding:5px 11px;font-size:13px;border-radius:16px}.num{font:600 32px/1.4 "Segoe UI";color:#186552}hr{border:0;border-top:1px solid #e5e9df;margin:16px 0}table{width:100%;border-collapse:collapse;text-align:left}td,th{border-bottom:1px solid #e6e9e1;padding:11px 6px}th{font-size:13px;color:#667769}.box{background:#f1f5e8;padding:16px;border-radius:12px;margin:12px 0}.muted,footer{color:#64796b;font-size:14px}pre{white-space:pre-wrap;word-break:break-all;font:14px/1.6 inherit;max-height:350px;overflow:auto}.wide{overflow:auto}summary{cursor:pointer}footer{text-align:center;margin-top:20px}.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.cards section{padding:18px} .cards b{font-size:19px}.cards .num{font-size:26px}button:disabled{opacity:.45;cursor:auto}@media(max-width:750px){.grid{display:block}.hero p{width:auto}header{height:auto;padding:16px}nav button{padding:8px}main,nav{padding:0 12px}section,.hero{padding:18px}h1{font-size:26px}td{min-width:65px}.row label{min-width:110px}}
+
+header strong{display:flex;align-items:center;gap:11px;letter-spacing:1.5px}header small{letter-spacing:2.2px;margin-left:1px}header{height:76px}header svg{width:44px;height:44px}
+body,input,select,textarea,.num{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;font-variant-numeric:lining-nums tabular-nums}
+.num{font-size:36px;letter-spacing:-1px;margin:3px 0;font-weight:650}
+form .row{align-items:flex-end}input[type=number]{font-size:16px;color:#163d33}
+.hero{isolation:isolate}.hero .view{position:absolute;right:0;bottom:0;height:100%;width:49%;z-index:-1;pointer-events:none}
+.hero h1{font-size:clamp(24px,3.25vw,34px);line-height:1.45;margin:9px 0}.hero p,.hero h1{width:59%;text-wrap:pretty}
+.ey{letter-spacing:2px}.hero p{font-size:14px;color:#dce9df}
+nav button{padding:12px 16px;border-bottom:3px solid transparent}nav button:first-child{margin-left:0}
+nav{gap:12px}nav .on{color:#144e3e}
+footer{display:flex;align-items:center;justify-content:center;gap:14px}footer button{font-weight:400;padding:4px 10px;background:transparent;font-size:13px}footer button:hover{background:#e6ebdf}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.staff{grid-template-columns:repeat(4,minmax(0,1fr))}.cards section:only-child{grid-column:1/-1}
+@media(max-width:820px){.staff{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:750px){header{height:72px}header svg{width:38px;height:38px}nav{gap:0;justify-content:space-between}nav button{padding:10px 4px;font-size:14px}.hero h1,.hero p{width:100%}.hero{padding-bottom:92px}.hero .view{height:100px;width:300px}.cards:not(.staff){grid-template-columns:1fr}header small{font-size:10px}header strong{font-size:19px;gap:8px}main{margin-top:15px}.staff section{padding:11px}.staff .num{font-size:22px}footer{gap:2px}}
+
+body{background:#f7f7f1}
+header{height:76px}header strong{gap:10px;color:#0c372e}
+header svg{width:45px;height:45px}
+.word{display:grid;line-height:1.2;font-size:22px;font-weight:700;letter-spacing:2px;gap:5px}
+.word small{font:600 10px/1 Arial;letter-spacing:1.82px;color:#164639}
+.hero{background:radial-gradient(ellipse 38% 147% at 83% 130%,#204f3d,transparent),linear-gradient(108deg,#123f35,#0a312b 88%);border-radius:16px;padding:29px 34px;border:0}
+.hero .view{width:53%;mask-image:linear-gradient(90deg,transparent,#000 34%)}
+.hero h1{font-family:"STZhongsong","Songti SC","SimSun",serif;font-size:clamp(25px,3.25vw,36px);font-weight:400;letter-spacing:.045em;color:#fcfbf1;margin:10px 0 8px}
+.hero p{color:#c9dcd3}.hero .ey{color:#d3e993;font-weight:500;letter-spacing:2px}
+@media(max-width:750px){.hero{padding:24px 21px 26px}.hero .view{width:74%;height:100%;opacity:.56;mask-image:linear-gradient(90deg,transparent 10%,#000 130%)}.hero h1{font-size:clamp(20px,5.65vw,28px);letter-spacing:0}.hero p{width:80%;font-size:13px}.word{font-size:19px}.word small{font-size:9px;letter-spacing:1.45px}header svg{width:38px;height:38px}}
+.purse{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 15px;border:1px solid #d6dfca;background:#fff;border-radius:40px;font-size:14px;white-space:nowrap}
+.purse em{border-radius:22px;font-style:normal;background:#d8ed83;padding:4px 14px}
+.purse svg{width:18px;height:18px}
+#wallet{width:min(530px,94vw);max-height:92dvh;border:none;border-radius:22px;padding:26px 28px;background:#fcfcf8;color:#153c34;box-shadow:0 20px 95px #071f2144}
+#wallet::backdrop{background:#071e1b77;backdrop-filter:blur(5px)}
+#wallet h2{margin:0;font-size:21px}
+#wallet .close{border-radius:50%;font:22px/32px Arial;padding:0;width:32px}
+.balance{position:relative;overflow:hidden;color:white;background:linear-gradient(105deg,#123e35,#1e5545);border-radius:15px;margin:18px 0 12px;padding:17px 22px;font-size:14px}
+.balance:after{content:'';position:absolute;inset:0 -15% 0 48%;transform:skewX(-26deg);background:repeating-linear-gradient(90deg,#cce98633,transparent 2px,transparent 13px);mask-image:linear-gradient(90deg,transparent,#000)}
+.balance b{display:block;color:#e0f59d;font:600 40px/1.23 "Segoe UI",sans-serif}
+.balance span{display:block;font-size:13px;margin-top:7px;color:#e6f1e8}
+#wallet .link{color:#376854;background:transparent;padding:10px 0;font-size:14px}
+.wbar{margin:8px 0}.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.packs button{padding:16px 0;border:1px solid #d7e0d5;background:white;border-radius:13px;font-size:13px;font-weight:400}
+.packs b{font-size:24px}.packs span{font-size:12px;color:#638074}.packs button div{font-size:17px;font-weight:600;margin:4px 0}
+.packs [aria-pressed=true]{border-color:#18563e;background:#eff7d8;box-shadow:inset 0 0 0 1px #18563e}
+#wallet .muted{font-size:13px}#wallet p{margin:17px 0}.full{width:100%}.receipt{text-align:center;margin-top:22px}
+.wline{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2e7dd;padding:12px 0}.history{max-height:36dvh;overflow:auto}
+.dialog{padding:20px;margin-top:18px}.dialog textarea{margin:12px 0}.dialog summary{font-size:13px;color:#507262}.dialog pre{font-size:13px}.dialog p.muted{margin:8px 0 0;font-size:13px}
+@media(max-width:540px){.purse{gap:5px;padding:4px 4px 4px 8px;font-size:12px}.purse em{padding:4px 9px}.purse svg{width:15px;height:15px}#wallet{padding:18px 15px}.packs{gap:6px}.packs b{font-size:19px}.dialog{padding:14px}.balance{padding:16px}.packs span{font-size:11px}}
+
+section{margin-top:16px}section section{margin-top:0}nav .aiBtn{margin-left:auto;background:#d7eb77;border-radius:40px;padding:7px 16px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cards section{padding:20px}.jobs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.warn{color:#963f1a}#helper{width:min(530px,94vw);border:none;border-radius:20px;color:inherit;padding:26px}#helper::backdrop{background:#12352f88}#answers,#thread{max-height:260px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;word-break:break-all}progress{width:100%;accent-color:#19765b}section{overflow-wrap:anywhere}.jobs button{padding:9px 14px}select{min-width:0}textarea{margin-bottom:10px}#plans{margin-top:22px}#plans h2{margin:8px 0}#plans .cards h2{font-size:18px}#plans .cards button{width:100%}dialog{overscroll-behavior:contain}#wallet{max-height:92vh}#brief .row label{min-width:150px}#helper .jobs button{padding:7px 12px}@media(max-width:760px){.cards{grid-template-columns:1fr}nav{gap:0;flex-wrap:wrap}nav button,nav .aiBtn{font-size:13px;padding:9px 6px}#brief .row label{min-width:125px}.row{flex-wrap:wrap}section{padding:16px}.jobs button{font-size:13px}} header{max-width:1300px}body{background:#f6f6ef}.shell{max-width:1300px;margin:auto;padding:0 24px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;align-items:start}nav{background:white;border-radius:18px;border:1px solid #e2e5db;display:flex;flex-direction:column;align-items:stretch;padding:20px 14px;position:sticky;top:16px;width:100%;margin:0;gap:6px}nav small{margin:0 8px 6px}nav hr{width:100%;margin:10px 0}nav button,nav .aiBtn{border-radius:10px;text-align:left;padding:11px 16px;margin:0;font-size:15px}nav .on{background:#e8f1e5;border:0;color:#125342}.roles{background:#f5f5ee;border-radius:12px;display:flex;padding:4px}.roles button{flex:1;text-align:center;padding:9px 0;font-size:14px}main{padding:0;margin:0 0 60px;width:100%;min-width:0}.hero{padding:30px 34px}.hero p:empty{display:none}.hero h1{font-size:30px;margin:4px 0}.hero .ey{letter-spacing:3px}.uploader{display:flex;align-items:center;gap:16px;margin:10px 0 18px}.upload{background:#eef3e8;color:#164838;cursor:pointer;border-radius:9px;border:1px dashed #abc4ad;flex:none;margin:0;padding:9px 14px;font-weight:bold}.upload:hover{background:#e3efd9}.assets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px}.file{background:#f6f7f2;border-radius:12px;padding:14px;margin-bottom:14px;overflow-wrap:anywhere}.file img,.file video{width:100%;max-height:320px;object-fit:contain;border-radius:8px}.file button{padding:6px 10px;font-size:13px}.file .row{margin-top:8px}.file p{margin:4px 0}#brief label{min-width:0}#brief input,#brief select{min-width:0}#brief .row{align-items:end}#brief textarea{min-height:92px}#brief .row label{min-width:min(190px,100%)}.grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.grid .row label{min-width:115px}.grid .row{align-items:end}#thread{margin-bottom:12px}#helper .box{white-space:pre-wrap}.cards section{min-width:0}#wallet .balance{margin-bottom:12px}
+@media(max-width:980px){.shell{grid-template-columns:165px minmax(0,1fr);padding:0 15px;gap:14px}nav{padding:15px 9px}.cards section{padding:14px}.grid{grid-template-columns:1fr}.hero h1{font-size:25px}}
+@media(max-width:760px){.shell{display:block;padding:0 12px}nav{position:static;display:grid;grid-template-columns:repeat(4,1fr);padding:7px;gap:3px;margin:0 0 12px}nav hr,nav small{display:none}.roles{grid-column:1/-1}nav button,nav .aiBtn{padding:8px 0;font-size:12px;text-align:center;white-space:nowrap}.hero{padding:18px}.hero h1{font-size:21px}.hero p{display:none}.cards{grid-template-columns:1fr}#brief .row label{min-width:135px}.grid section{margin-top:0}.grid{gap:0}header{padding:0 14px}}
+ .vip{background:#154338;color:white;border-radius:15px;padding:17px 20px;margin-top:18px;font-size:14px}.vip .row{margin-bottom:9px}.vip small,.vip strong{color:#def38a}.vip .lime{color:#173c35}.vip s{opacity:.75}.matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.matches section{display:flex;flex-direction:column;margin:0;padding:22px}.matches section>p{flex:1;color:#50665b;margin:14px 0 19px}.matches details{margin-bottom:15px}.who{display:flex;align-items:center;gap:12px}.avatar{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#e9f3d3;font-size:19px;font-weight:bold}.matches section:nth-child(2n) .avatar{background:#dbede5}.gold{color:#715014;background:#fff3cf;font-size:12px;font-weight:bold;border-radius:9px;padding:5px 9px}.explore{margin-top:0}.explore h2{font-size:27px}.matches button{padding:9px 13px}.matches h3{margin-bottom:0}#thread:empty{display:none}@media(max-width:760px){nav{grid-template-columns:repeat(3,1fr)}.matches{grid-template-columns:1fr}.explore .row label{min-width:80px}} .profileTile{background:white;border-radius:18px;border:1px solid #dee5da;text-align:left;display:flex;flex-direction:column;gap:14px;padding:22px;font-weight:400;min-width:0;overflow-wrap:anywhere;transition:.18s}
+.profileTile:hover{filter:none;transform:translateY(-2px);border-color:#83a998;box-shadow:0 6px 16px #2145360b}
+.profileTile>.row{width:100%}.profileTile .row:last-child{margin-top:auto}.profileTile:nth-child(2n) .avatar,.contact:nth-child(2n) .avatar{background:#dbece7}.subject{font-size:17px}.caption,.last{display:block;color:#63796f;font-weight:400;font-size:13px}.snippet{color:#526961;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.visit{font-size:13px;color:#175846;font-weight:600}.chev{font-size:22px;color:#82998c}
+#person,#terms{color:inherit;border:0;border-radius:20px;width:min(560px,94vw);padding:24px 26px 0;max-height:86vh;overflow-wrap:anywhere}#terms{padding-bottom:24px}dialog::backdrop{background:#0f322e77;backdrop-filter:blur(4px)}.identity{display:flex;align-items:center;gap:16px;margin:14px 0 20px}.identity h2{margin:0;font-size:24px}.identity .avatar{height:60px;width:60px;font-size:24px}.metrics{display:flex;justify-content:space-around;text-align:center;background:#eff4ea;padding:15px 0;border-radius:14px;font-size:13px}.metrics b{display:block;font-size:19px}.sticky{position:sticky;bottom:0;background:#fff;padding:16px 0}.sticky button{width:100%}.artgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sample{isolation:isolate;position:relative;overflow:hidden;border-radius:12px;padding:15px;aspect-ratio:1.55;background:#16493e;color:#f1f9d4}.sample:before{content:'';position:absolute;width:83%;aspect-ratio:1;right:-22%;bottom:-64%;border-radius:50%;background:repeating-radial-gradient(circle,#d3e86d 0 3px,transparent 4px 9px);z-index:-1}.sample small{color:inherit;font-size:10px}.sample b{display:block;font-size:clamp(16px,3vw,24px);margin-top:10px}.art1{background:#ffe19a;color:#543c28}.art1:before{background:#f99963}.art2{background:#213e64}.art2:before{background:repeating-linear-gradient(45deg,#87aad6 0 4px,transparent 5px 10px)}.art3{background:#f4cdca;color:#653f48}.art3:before{background:#df8080}.past{padding:10px 0;border-bottom:1px solid #eee}.past span{float:right;color:#628074}
+.messenger{display:grid;grid-template-columns:minmax(210px,31%) minmax(0,1fr);padding:0;margin:0;overflow:hidden;height:clamp(545px,calc(100dvh - 114px),790px)}.messenger aside{min-width:0;border-right:1px solid #e4e9df;overflow:auto;padding:20px 10px}.messenger aside h2{margin-left:8px}.messenger aside input{font-size:13px;margin-bottom:14px}.contact{display:flex;align-items:center;gap:10px;width:100%;background:white;padding:14px 10px;text-align:left;position:relative}.contact[hidden]{display:none}.contact.chosen{background:#eef4e7}.contact em{background:#c9583d;color:white;position:absolute;left:35px;top:12px;border-radius:18px;font:11px Arial;padding:3px 6px}.cbody{flex:1;min-width:0}.cbody .row{flex-wrap:nowrap;gap:4px}.cbody b,.last,.cbody .caption{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.avatar{flex-shrink:0}.last{color:#526961}.contact .avatar,.chatHead .avatar{width:38px;height:38px;font-size:16px}.messenger time{font-size:11px;color:#75897f;font-weight:400;white-space:nowrap}
+.conversation{display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;min-width:0;min-height:0}.chatHead,.jobBar{display:flex;align-items:center;padding:14px 20px;gap:12px}.chatHead button,.projectInfo{background:none;padding:0}.chatHead span:last-child{color:#64776d;font-size:12px;font-weight:400}.jobBar{background:#f1f5ea;justify-content:space-between;overflow-wrap:anywhere}.jobBar button{flex-shrink:0;background:#fff;border:1px solid #d2dece;padding:7px 12px;font-size:13px}.conversation #thread{max-height:none;display:block;background:#fafbf8;padding:16px;overflow:auto}.bubbleRow{display:flex;gap:10px;margin-bottom:16px;align-items:flex-start}.bubbleRow>div{max-width:76%}.bubbleRow.sent{flex-direction:row-reverse}.bubbleRow.sent time{display:block;text-align:right}.bubbleRow .avatar{width:32px;height:32px;font-size:14px;background:#e1ece6}.bubble{background:#fff;padding:10px 14px;border-radius:3px 15px 15px 15px;border:1px solid #e5eadf;white-space:pre-wrap}.sent .bubble{background:#dff08e;border-color:#dff08e;border-radius:15px 3px 15px 15px}.composer{border-top:1px solid #e6eadf;padding:10px 18px 14px}.composer textarea{border:none;background:white;margin:0;padding:6px;resize:none}.projectInfo{font-size:13px;color:#58776c}.empty{text-align:center;padding:60px 16px;color:#678378}.backChat{display:none}.editor{margin-top:0}
+@media(max-width:760px){nav{grid-template-columns:repeat(3,1fr)}.messenger{display:block;height:auto}.messenger aside{border:none}.messenger .conversation,.messenger.chatOpen aside{display:none}.messenger.chatOpen .conversation{display:grid;height:max(490px,calc(100dvh - 195px))}.backChat{display:block;font-size:24px}.chatHead,.jobBar{padding:8px 12px}.messenger.chatOpen{scroll-margin-top:4px}.sample{aspect-ratio:1.15}.profileTile{padding:16px}.composer textarea{font-size:16px}}
+@media(max-width:760px){body:has(.chatOpen) header,body:has(.chatOpen) nav{display:none}body:has(.chatOpen) .shell{padding:0}body:has(.chatOpen) main{margin:0}.messenger.chatOpen .conversation{height:100dvh}.messenger.chatOpen{border-radius:0}.composer{padding-bottom:max(10px,env(safe-area-inset-bottom))}}</style><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiPjxwYXRoIGZpbGw9IiMxMTNkMzMiIGQ9Ik0yIDE2IDIxIDVWNDlMMiA2MFpNMjcgMTYgNDYgNVY0OUwyNyA2MFoiLz48cGF0aCBmaWxsPSIjYTBjMTNjIiBkPSJNMzEgNjEgNTEgNDlINjRMNDQgNjFaIi8+PC9zdmc+">
+<header><strong><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512"><path fill="#113d33" d="M2 16 21 5V49L2 60ZM27 16 46 5V49L27 60Z"/><path fill="#a0c13c" d="M31 61 51 49H64L44 61Z"/></svg><span class="word">第二人生<small>SECOND LIFE</small></span></strong><button class="purse" onclick="showWallet()" aria-label="我的积分与充值"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 9V6H5a2 2 0 0 1 0-4h12v4M3 4v15a2 2 0 0 0 2 2h15v-5"/><rect x="13" y="10" width="9" height="6" rx="2"/><circle cx="16" cy="13" r=".6"/></svg><span><b data-points>10</b> 积分</span><em>充值</em></button></header><dialog id="wallet" aria-labelledby="wtitle"></dialog><dialog id=helper></dialog><dialog id=person></dialog><dialog id=terms></dialog><div class=shell><nav></nav><main></main></div>
+<script>
+const $=s=>document.querySelector(s),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),money=n=>'¥'+n.toLocaleString('zh-CN',{maximumFractionDigits:2}),names=['接单者中心','发布需求','调度方案','联合工作室'],roles=['ATLAS','IRIS','NEXUS','ORBIT'],job=['人才发展','需求分析','资源调度','项目运营'],skills=['策划','设计','剪辑'],deliver=['宣传文案 1 份','1080 × 1440 海报 1 张','30 秒竖屏 MP4 1 条'],seed=()=>({v:0,budget:2500,raw:'下周来学校做招聘宣讲，想让同学们提前知道我们，全部费用不超过 2,500 元，你们能帮我弄好吗？',hours:[4,6,8],kind:0,left:false,late:false,log:[],u:null,plan:null,lock:false,done:0,actual:[],ai:[]})
+let db=JSON.parse(localStorage.getItem('sl_campus_v3')||'null')||seed(),page=0,ready=false
+const save=()=>localStorage.setItem('sl_campus_v3',JSON.stringify(db)),log=(who,msg,data)=>{db.log.unshift({time:new Date().toTimeString().slice(0,5),who,msg,v:db.v,data:JSON.parse(JSON.stringify(data??null))});save()},btn=(label,fn,c='go')=>'<button class="'+c+'" onclick="'+fn+'">'+label+'</button>',box=s=>'<div class="box">'+s+'</div>',num=(id,label,n,min=1,max=99999)=>'<label>'+label+'<input required type=number id="'+id+'" value="'+n+'" min="'+min+'" max="'+max+'"></label>',val=id=>+$('#'+id).value,table=(heads,rows)=>'<div class=wide><table><tr>'+heads.map(t=>'<th>'+t+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</table></div>'
+const slogans=['一技之长，另有天地。','心有所想，落笔成行。','山水有相逢，所长各不同。','各执一笔，共绘一卷。','心有经纬，行有方向。']
+function hero(i,title,desc){return '<div class=hero><svg class="view" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 180" preserveAspectRatio="none"><defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#12483d"/><stop offset="0.24" stop-color="#538874"/><stop offset="0.43" stop-color="#dcf5bd"/><stop offset="0.62" stop-color="#93b67b"/><stop offset="0.82" stop-color="#235845"/><stop offset="1" stop-color="#aaca75"/></linearGradient><linearGradient id="silk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0e352e"/><stop offset="0.25" stop-color="#21574b"/><stop offset="0.46" stop-color="#539576"/><stop offset="0.56" stop-color="#346a50"/><stop offset="0.76" stop-color="#174332"/><stop offset="1" stop-color="#35654b"/></linearGradient><linearGradient id="leaf" x1="0.1" y1="1" x2="0.85" y2="0"><stop offset="0" stop-color="#0b302a"/><stop offset="0.26" stop-color="#1b4f43"/><stop offset="0.43" stop-color="#56816b"/><stop offset="0.67" stop-color="#839f69"/><stop offset="0.83" stop-color="#345b47"/><stop offset="1" stop-color="#0e392f"/></linearGradient><linearGradient id="rib" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#113d32"/><stop offset="0.22" stop-color="#78a389"/><stop offset="0.53" stop-color="#bcd992"/><stop offset="0.74" stop-color="#d8ec98"/><stop offset="1" stop-color="#478065"/></linearGradient></defs><path d="M76.0 235 L76.0 252.0 L134.0 218.0 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M89.5 235 L89.5 236.3 L147.5 202.3 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M103.1 235 L103.1 220.7 L161.1 186.7 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M116.6 235 L116.6 205.3 L174.6 171.3 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M130.2 235 L130.2 190.2 L188.2 156.2 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M143.7 235 L143.7 175.6 L201.7 141.6 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M157.3 235 L157.3 161.6 L215.3 127.6 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M170.8 235 L170.8 148.2 L228.8 114.2 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M184.4 235 L184.4 135.5 L242.4 101.5 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M197.9 235 L197.9 123.7 L255.9 89.7 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M211.5 235 L211.5 112.9 L269.5 78.9 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M225.0 235 L225.0 103.0 L283.0 69.0 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M238.6 235 L238.6 94.2 L296.6 60.2 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M252.1 235 L252.1 86.6 L310.1 52.6 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M265.7 235 L265.7 80.1 L323.7 46.1 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M279.2 235 L279.2 74.9 L337.2 40.9 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M292.8 235 L292.8 71.0 L350.8 37.0 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M306.3 235 L306.3 68.4 L364.3 34.4 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M319.9 235 L319.9 67.1 L377.9 33.1 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M333.4 235 L333.4 67.2 L391.4 33.2 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M347.0 235 L347.0 68.6 L405.0 34.6 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M360.5 235 L360.5 71.3 L418.5 37.3 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M374.1 235 L374.1 75.4 L432.1 41.4 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M387.6 235 L387.6 80.7 L445.6 46.7 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M401.2 235 L401.2 87.2 L459.2 53.2 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M414.7 235 L414.7 95.0 L472.7 61.0 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M428.3 235 L428.3 103.9 L486.3 69.9 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M441.8 235 L441.8 113.9 L499.8 79.9 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M455.4 235 L455.4 124.8 L513.4 90.8 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M468.9 235 L468.9 136.7 L526.9 102.7 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M482.5 235 L482.5 149.4 L540.5 115.4 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/><path d="M496.0 235 L496.0 162.9 L554.0 128.9 V235Z" fill="url(#leaf)" stroke="url(#rib)" stroke-width=".68"/></svg><div class=ey>'+['接单者','发布者','方案','联合工作室','作品集'][i]+'</div><h1>'+(page===3?'我的作品':page===4?'接单者作品':slogans[i])+'</h1><p>'+'</p></div>'}
+const assistants=['知禾','言初','星桥','时序']
+const walletKey='sl_demo_points_v1',packs=[[6,60],[18,200],[50,600]],wallet=$('#wallet')
+let chosen=1,view='packs'
+function ledger(){return JSON.parse(localStorage.getItem(walletKey)||'null')||[]}
+function credit(){return ledger().reduce((a,b)=>a+b.amount,0)}
+function updatePoints(){document.querySelectorAll('[data-points]').forEach(el=>el.textContent=credit().toLocaleString('zh-CN'))}
+function book(label,amount,yuan=0){
+ const entries=ledger()
+ entries.unshift({label,amount,yuan,at:new Date().toISOString()})
+ localStorage.setItem(walletKey,JSON.stringify(entries))
+ updatePoints()
+}
+if(!localStorage.getItem(walletKey))book('新用户赠送',10)
+updatePoints()
+window.addEventListener('storage',e=>{if(e.key===walletKey){updatePoints();if(wallet.open)showWallet(view)}})
+function showWallet(which='packs'){
+ view=which
+ const [yuan,points]=packs[chosen]
+ const top='<div class="row"><h2 id="wtitle">'+(side?'积分与会员':'我的积分')+'</h2><button class="close" type="button" aria-label="关闭" onclick="wallet.close()">×</button></div>'
+ const balance='<div class="balance"><div>可用积分</div><b data-points>'+credit().toLocaleString('zh-CN')+'</b><span>在线 AI 每次回复 1 积分</span></div>'
+ let body=''
+ if(view==='packs'){
+ body='<div class="row wbar"><b>选择充值套餐</b><button class="link" onclick="showWallet(\'history\')">积分明细 →</button></div><div class="packs">'+packs.map(([cost,n],idx)=>'<button aria-pressed="'+(chosen===idx)+'" onclick="choosePack('+idx+')"><b>'+n+'</b> 积分<div>¥'+cost+'</div><span>'+(n>cost*10?'含赠送 '+(n-cost*10)+' 积分':'基础套餐')+'</span></button>').join('')+'</div><p class="muted">模拟体验</p><button class="go full" onclick="showWallet(\'confirm\')">下一步 · ¥'+yuan+'</button>'
+ }else if(view==='confirm'){
+ body='<h3>确认模拟充值</h3><div class="wline"><span>所选套餐</span><b>¥'+yuan+'　/　'+points+' 积分</b></div><div class="wline"><span>充值后余额</span><b>'+(credit()+points)+' 积分</b></div><div class="wline"><span>实际支付</span><b>¥0.00</b></div><p class="muted">模拟体验</p><div class="row"><button onclick="showWallet()">返回修改</button><button class="go" onclick="confirmPack()">确认模拟充值</button></div>'
+ }else if(view==='done'){
+ body='<div class="receipt" role="status"><h2>已模拟充值 '+points+' 积分</h2><p>积分已到账</p><button class="go full" onclick="wallet.close()">完成</button><button class="link" onclick="showWallet(\'history\')">查看积分明细 →</button></div>'
+ }else{
+ body='<div class="row wbar"><b>积分明细</b><button class="link" onclick="showWallet()">返回充值</button></div><div class="history">'+ledger().map(e=>'<div class="wline"><div>'+esc(e.label)+'<div class="muted">'+esc(new Date(e.at).toLocaleString('zh-CN'))+'</div></div><b>'+(e.amount>0?'+':'')+esc(e.amount)+'</b></div>').join('')+'</div>'
+ }
+ wallet.innerHTML=top+balance+body+(view==='packs'&&side?vipPanel():'')
+ if(!wallet.open)wallet.showModal()
+ wallet.scrollTop=0
+}
+function choosePack(i){chosen=i;showWallet();wallet.querySelector('[aria-pressed=true]').focus()}
+function confirmPack(){
+ if(view!=='confirm'||!wallet.open)return
+ const [yuan,n]=packs[chosen]
+ book('模拟充值 · ¥'+yuan+' 套餐',n,yuan)
+ showWallet('done')
+}
+wallet.addEventListener('click',e=>{if(e.target===wallet){let r=wallet.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)wallet.close()}})
+
+
+function talent(){let u=db.u||{week:12,target:2000,skill:1,d:6,price:400,floor:100};return hero(0,'一技之长，另有天地。','给自己留出获客和沟通的时间，再看哪些订单能支撑你的第二职业。')+'<div class=grid><section><h2>我的能力卡</h2><form onsubmit="profile();return false"><label>公开昵称<input required maxlength=24 id=nick value="'+esc(u.nick||'用户123')+'"></label><label>个人介绍<textarea maxlength=180 id=bio rows=2 placeholder="擅长的项目、经验和合作方式">'+esc(u.bio||'')+'</textarea></label><div class=row>'+num('week','每周可投入（小时）',u.week,1,168)+num('target','月收入目标（元）',u.target)+'</div><div class=row><label>有作品支持的技能<select id=skill>'+skills.map((x,i)=>'<option value='+i+(u.skill===i?' selected':'')+'>'+x+'</option>').join('')+'</select></label>'+num('d','当日空档（小时）',u.d,1,24)+'</div><div class=row>'+num('price','固定任务报价（元）',u.price)+num('floor','最低时薪（元）',u.floor)+'</div><label><input id=join type=checkbox '+(u.join?'checked':'')+'> 参与项目匹配</label><button class=go>确认能力卡并测算</button></form></section><section><h2>月度收入路径</h2>'+box('<small>目标交付时薪</small><div class=num>¥'+(Math.ceil(u.target/(3*u.week)*100)/100).toFixed(2)+'</div>每月可交付 '+3*u.week+' 小时 · 已预留 25% 时间')+'<p>按当前扣费后收入，至少需要 '+Math.ceil(u.target/(u.price-fee(u.price,vip())))+' 单。按每单 '+db.hours[u.skill]+' 小时估计，最多可交付 '+Math.floor(u.week*3/db.hours[u.skill])+' 单。</p><b>30 天</b>　制作两份样稿，试报一单。<hr><b>90 天</b>　比较独立接单、团队协作和原创模板销售的实际时薪。'+''+'</section></div>'}
+function profile(){if(db.lock)return alert('项目已锁定，请先导出记录，再点击页底的「重新开始」');if(val('d')>val('week'))return alert('单日空档超过每周总时长');if(!$('#nick').value.trim()||blocked($('#nick').value+$('#bio').value))return alert('请检查昵称和介绍，移除敏感信息');db.u={nick:$('#nick').value.trim(),bio:$('#bio').value.trim(),week:val('week'),target:val('target'),price:val('price'),floor:val('floor'),skill:val('skill'),d:val('d'),join:$('#join').checked};save();go(0)}
+
+const base={title:'校园文化节招募',raw:'设计一张校园文化节招募海报，突出活动时间、地点和报名方式。',kind:0,budget:600,days:5,rights:0,student:0}
+let draft=db.draft3||{...base},projects=db.projects||[],active=0,side=0,selected=-1,pending=false
+db.projects=projects
+const kinds=['活动海报 · PNG','活动短片 · 30 秒竖屏 MP4','推文排版 · 文案与长图'],teams=[['小满 · 独立制作','青禾 · 制作与校对','舟行 · 双人加急'],['阿洛 · 剪辑','光影组 · 剪辑与字幕','竹影组 · 并行制作'],['小北 · 独立排版','知行组 · 文案与排版','闻溪组 · 同步校审']]
+const vip=()=>Number(localStorage.slvip3||0)>Date.now(),fee=(n,v)=>v?0:Math.round(n*8)/100
+const cloud=parent!==window&&location.protocol.startsWith('http'),online=location.protocol.startsWith('http'),waiting={}
+function post(type,data){parent.postMessage({isStreamlitMessage:true,type:'streamlit:'+type,...data},'*')}
+let live=false
+window.onmessage=e=>{if(e.source!==parent||e.data.type!=='streamlit:render')return
+let {enabled,result}=e.data.args;live=enabled;if($('#mode'))$('#mode').textContent=mode()
+if(result&&waiting[result.id]){waiting[result.id](result);delete waiting[result.id]}}
+if(cloud){post('componentReady',{apiVersion:1});post('setFrameHeight',{height:850})}
+else if(online)fetch('/status').then(r=>r.json()).then(x=>{live=!!x.ready;if($('#mode'))$('#mode').textContent=mode()}).catch(()=>{})
+function rpc(data){return new Promise((resolve,reject)=>{let id=crypto.randomUUID();waiting[id]=resolve;post('setComponentValue',{value:{id,...data},dataType:'json'});setTimeout(()=>{if(waiting[id]){delete waiting[id];reject(Error('请求超时，请重试'))}},55000)})}
+function mode(){return live?'在线 · 1 积分 / 次':'离线建议'}
+function opts(id,label,list,v){return '<label>'+label+'<select id='+id+'>'+list.map((s,k)=>'<option value='+k+(k===v?' selected':'')+'>'+s+'</option>').join('')+'</select></label>'}
+function publish(){let d=draft;return hero(1,'','从一份校园需求开始，挑选适合你的伙伴。')+
+'<section><div class=row><h2>发布需求</h2>'+''+'</div><form id=brief oninput="edit()" onsubmit="compare();return false"><div class=row><label>发布者名称<input readonly id=ownerName maxlength=24 required value="'+esc(d.owner||db.publisher.name)+'"></label><label>项目名称<input id=title maxlength=48 required value="'+esc(d.title)+'"></label>'+opts('kind','交付内容',kinds,d.kind)+'</div><label>具体要求<textarea required id=raw maxlength=600 rows=2>'+esc(d.raw)+'</textarea></label><div class=row>'+num('budget','总预算（元）',d.budget)+num('days','交付期限（天）',d.days,1,90)+opts('rights','素材来源',['原创文字与自绘图形','含商品照、人物或其他外部素材','来源不明'],d.rights)+'</div>'+uploadBox(1)+'<div class=row><button class=go>查看方案</button><button type=button onclick="listGig()">发布到自由匹配</button></div></form></section><div id=plans></div>'}
+function edit(){draft={owner:$('#ownerName').value.trim(),title:$('#title').value.trim(),raw:$('#raw').value.trim()};for(let x of ['kind','budget','days','rights'])draft[x]=val(x);db.draft3=draft;save();selected=-1;$('#plans').innerHTML=''}
+function risk(d){let t=d.raw+d.title+(d.owner||'')
+if(/代写|代考|刷单|押金|垫资|返利|博彩|代做作业|先转账/.test(t))return '涉及学术代做、预付或其他高风险内容，停止发布。'
+if(/留学生接单|国际学生接单/.test(t))return '国际学生有偿参与须先向学院及留学生管理办公室核实资格、审批和签注。'
+if(blocked(t))return '请去除联系方式和敏感资料。';if(d.rights||/商品|照片|肖像|校徽|校标|品牌|商标|版权|真人|人像|网图|摄影|音乐|logo/i.test(t))return '暂缓发布。请保留素材来源、权利人、用途和授权期限，交由平台人工核验。请改用原创素材。'
+if(!d.title||d.raw.length<8||d.budget<1||d.days<1)return '请补充项目名称、至少八字的具体要求、预算和期限。'
+return ''}
+function plans(d){let p=[0,1,2].map(k=>({name:teams[d.kind][k],price:[260,400,560][k]*[1,1.5,.75][d.kind],days:[5,3,2][k],rounds:[1,2,2][k],label:['轻量','均衡','加急'][k]}));let u=db.u;if(u?.join&&db.portfolio.length&&u.skill===[1,2,0][d.kind]&&u.d>0)p.push({name:(u.nick||'用户123')+' · 独立制作',label:'个人',price:u.price,days:Math.ceil(db.hours[u.skill]/u.d),rounds:1});if(p.length===4&&vip())p.unshift(p.pop());return p}
+function valid(p,d){return p.price<=d.budget&&p.days<=d.days}
+function compare(){edit();let d=draft,r=risk(d);$('#plans').innerHTML=r?'<section class=warn>'+r+'</section>':'<details><summary>查看接单者作品</summary>'+profileCard()+'</details><div class=row><h2>选择合作方案</h2>'+''+'</div><div class=cards>'+plans(d).map((p,k)=>'<section><small>0'+(k+1)+'　/　'+p.label+'</small><h2>'+esc(p.name)+'</h2><div class=num>'+money(p.price)+'</div><p>'+p.days+' 天交付　·　修改 '+p.rounds+' 次</p>'+(valid(p,d)?btn('选择'+p.label+'方案','pick('+k+')'):'<b class=warn>'+(p.price>d.budget?'超预算 '+money(p.price-d.budget):'需延长 '+(p.days-d.days)+' 天')+'</b>')+'</section>').join('')+'</div><div id=summary></div>';previews();$('#plans').scrollIntoView()}
+function pick(k){selected=k;let p=plans(draft)[k];$('#summary').innerHTML='<section><h2>确认合作邀请 · '+p.label+'</h2>'+esc(draft.title)+'　/　'+kinds[draft.kind]+'　/　'+esc(p.name)+'<p>接单后 '+p.days+' 天交付，含 '+p.rounds+' 次修改。总价 '+money(p.price)+'。</p>'+btn('确认并同步到联合工作室','create()')+'</section>';$('#summary').scrollIntoView()}
+function create(){if(loading)return alert('请等文件上传完成');let p=plans(draft)[selected];if(!p||risk(draft)||!valid(p,draft))return
+projects.unshift({attachments:[...db.briefFiles],...draft,...p,state:'待接单',chat:[],files:[],events:['发布者确认邀请'],id:crypto.randomUUID()});let j=projects[0];db.inbox.unshift({...j,project:j.id,id:crypto.randomUUID(),limit:j.days,updated:Date.now()});db.briefFiles=[];save();active=side=0;selected=-1;go(2)}
+function studio(){let j=projects[active];return hero(3,'','选中项目，和伙伴一起跟进进度与成果。')+(j?'<div class=jobs>'+projects.map((p,k)=>btn(esc(p.title)+' ｜ '+p.state,'switchJob('+k+')',k===active?'go':'')).join('')+'</div><section><div class=row><h2>'+esc(j.title)+'</h2>'+'</div>'+esc(j.raw)+filesMarkup(j.attachments)+'<p>'+esc(cleanName(j.name))+'　·　'+kinds[j.kind]+'　·　'+money(j.price)+'　·　'+(j.due?'截止 '+j.due:'接单后 '+j.days+' 天')+'　·　修改 '+j.rounds+' 次</p><progress max=3 value='+({'待接单':0,'待验收':2,'已完成':3}[j.state]??1)+'></progress><b>'+j.state+'</b>　'+j.events.map(esc).join(' → ')+'</section><div class=grid><section><div class=row><h2>交付成果</h2>'+''+'</div>'+results(j)+'</section><section><h2>项目对话</h2><div id=thread>'+messages(j.chat.concat(j.remote||[]))+'</div><textarea id=msg rows=2 maxlength=400 placeholder="沟通交付细节，请勿发送联系方式或付款信息"></textarea>'+btn('发送消息','sendMsg()')+(cloud?'<hr><details><summary>跨设备双人聊天</summary><p>仅分享聊天，不同步作品。邀请码仅发给合作方。</p><input id=room placeholder="粘贴对方的邀请码" value="'+esc(j.room||'')+'">'+btn('生成邀请码','roomNew()','')+btn('连接 / 刷新','syncRoom()','')+'<div id=notice></div></details>':'')+'</section></div>':'<section><h2>还没有项目</h2>'+(side?'暂无合作邀请':btn('发布第一个需求','go(1)'))+'</section>')}
+function switchJob(k){active=k;go(2)}
+function messages(a){return a.map(m=>'<div class=box><b>'+['发布者','接单者'][m.s]+'</b>　<small>'+esc(m.time)+'</small><br>'+esc(m.text)+'</div>').join('')||'<p class=muted>邀请已发出，可以先商量交付标准。</p>'}
+const blocked=t=>/押金|转账|收款码|垫付|验证码|身份证|银行卡|微信|1[3-9]\d{9}|sk-|https?:|代写|刷单/.test(t)
+async function sendMsg(){let j=projects[active],t=$('#msg').value.trim();if(!t||blocked(t))return alert('请填写有效消息，禁止私下付款、联系方式和敏感资料。')
+if(j.room){if(await syncRoom(t))$('#msg').value='';return}
+let link=db.inbox.find(t=>t.project===j.id);if(link)bump(link);j.chat.push({s:side,text:t,time:new Date().toTimeString().slice(0,5)});save();$('#thread').innerHTML=messages(j.chat.concat(j.remote||[]));$('#msg').value='';$('#thread').scrollTop=99999}
+function roomNew(){$('#room').value=crypto.randomUUID();syncRoom()}
+async function syncRoom(text=''){let j=projects[active],room=$('#room').value.trim();if(!/^[a-f0-9-]{36}$/.test(room))return alert('请先生成或填写邀请码')
+try{let r=await rpc({room,text,side});if(r.error)throw Error(r.error);j.room=room;j.remote=r.chat;save();if(projects[active]===j&&$('#thread')){$('#thread').innerHTML=messages(j.chat.concat(j.remote));$('#notice').textContent='已连接，点击刷新获取新消息';$('#thread').scrollTop=99999}return true}catch(e){alert(e.message)}}
+function results(j){let f=fee(j.price,j.vip??vip());return (side?'<p>接单者'+((j.vip??vip())?' VIP 免佣':'手续费 8%')+'　'+money(f)+'　·　预计到手 '+money(j.price-f)+'</p>':'')+j.files.map((a,k)=>box('<b>版本 '+(k+1)+'</b><p>'+esc(a.text)+'</p>'+filesMarkup(a.assets)+(a.img?'<img style="width:100%" src="'+a.img+'">':'')+(a.note?'修改意见　'+esc(a.note):''))).join('')+
+(j.state==='待接单'?(side?btn('确认档期并接单','act(1)')+btn('婉拒','act(6)',''):'等待接单者确认档期'):side&&['制作中','修改中'].includes(j.state)?'<textarea id=work placeholder="成果正文或交付说明" maxlength=1200></textarea>'+uploadBox(2)+btn('提交验收','act(2)'):!side&&j.state==='待验收'?btn('通过验收','act(3)')+(j.files.length<=j.rounds?btn('提出修改','act(4)',''):'修改次数已用完'):'')+
+(!['已完成','争议暂停','已拒绝'].includes(j.state)?'<hr>'+btn('举报 / 暂停项目','act(5)',''):'')}
+async function act(k){let j=projects[active],s=j.state
+if(k===1&&side&&s==='待接单'){j.vip=vip();j.due=new Date(Date.now()+j.days*86400000).toLocaleString();j.state='制作中'}
+else if(k===6&&side&&s==='待接单')j.state='已拒绝'
+else if(k===2&&side&&['制作中','修改中'].includes(s)){let text=$('#work').value.trim();if(loading)return alert('上传中');if(!text||blocked(text))return alert('请填写交付说明');if(j.state!==s)return;j.files.push({text,assets:j.pendingFiles||[]});j.pendingFiles=[];j.state='待验收'}
+else if(k===3&&!side&&s==='待验收')j.state='已完成'
+else if(k===4&&!side&&s==='待验收'&&j.files.length<=j.rounds){let t=prompt('请填写具体修改意见')?.trim();if(!t)return;j.files.at(-1).note=t;j.state='修改中'}
+else if(k===5&&!['已完成','争议暂停','已拒绝'].includes(s)){let t=prompt('请说明争议原因，记录后将暂停交付与结算。')?.trim();if(!t)return;j.events.push(t);j.state='争议暂停'}
+else return;j.events.push(j.state);try{save()}catch{alert('本机存储已满，提交未保存');location.reload();return}go(2)}
+
+
+let agent=1
+function ctx(i){let j=projects[active];if(page===8)return {发布者:db.publisher.name,介绍:db.publisher.intro};if(page===5)return {身份:side?'接单者':'发布者',类型:filter,搜索:searchTerm,候选:(side?gigs():people()).slice(0,5).map(({name,title,note,price,budget,days})=>({name,title,note,price,budget,days}))};if(page===6){let t=currentThread();return {项目:t?.title,报价:t?.price,期限:t?.limit}}return [db.u?{每周小时:db.u.week,目标月净收入:db.u.target,单项小时:db.hours[db.u.skill],每日空档:db.u.d,报价:db.u.price,净收入:db.u.price-fee(db.u.price,vip()),最低时薪:db.u.floor,技能:skills[db.u.skill]}:{提示:'请先保存能力卡'},draft,{需求:draft,方案:plans(draft),作品:db.portfolio.map(f=>f.title||f.name)},j?{项目:j.title,进展:j.state,期限:j.due,版本:j.files.length,金额:j.price}:{提示:'暂无项目'}][i]}
+function advice(i){if(page===5)return side?'选择适合的项目，联系发布者商量报价和交期。':'按技能筛选后，参考作品和交期，再联系接单者。';if(page===6)return '请在会话中核对报价、交期和交付范围，双方确认后再开始制作。';let j=projects[active],u=db.u,p=plans(draft).filter(x=>valid(x,draft));return ['请先保存能力卡。',risk(draft)||'请补充准确的活动时间、目标读者、成品尺寸与验收人。交付规格为'+kinds[draft.kind]+'。',risk(draft)||(p.length?p.map(x=>x.label+' '+money(x.price)+' / '+x.days+' 天').join('，')+'。预算优先选'+p[0].label+'。':'请增加预算或延长期限。'),j?j.state+' · '+({'待接单':'等待接单者确认档期','制作中':'接单者提交首稿','修改中':'根据意见上传新版本','待验收':'发布者检查最新版本','已完成':'保存交付记录','争议暂停':'请保留证据，等待人工处理','已拒绝':'请重新选择合作方'}[j.state]):'请先在发布需求页确认方案。'][i]}
+async function ask(){if(pending)return;let i=agent,q=$('#query').value.trim(),out=$('#answer'),u=db.u
+if(!q||blocked(q)||blocked(JSON.stringify(ctx(i)))){out.textContent='请检查输入，移除敏感信息。';return}
+if(!live){out.textContent=''+(i===0&&u?'每月可交付 '+3*u.week+' 小时，目标时薪 ¥'+(u.target/(3*u.week)).toFixed(2):advice(i));return}
+if(credit()<1)return showWallet()
+pending=true;out.textContent='正在回复…'
+try{let data={i,data:ctx(i),question:'你对外统一叫第二人生助手，不提及岗位名称。'+q,history:db.ai.filter(t=>t.i===i&&t.c===JSON.stringify(ctx(i))).slice(-2).map(t=>({q:t.q,a:t.a}))}
+let x=cloud?await rpc(data):await (await fetch('/review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})).json()
+if(!x.answer)throw Error(x.error||'暂未收到回复');book('AI 助手',-1);db.ai.push({i,q,a:x.answer,c:JSON.stringify(data.data)});save();if(agent===i&&$('#helper').open)help(i)
+}catch(e){out.textContent=e.message}finally{pending=false}}
+const storage=new Promise((ok,no)=>{const req=indexedDB.open('secondLifeFiles',1);req.onupgradeneeded=()=>req.result.createObjectStore('assets');req.onsuccess=()=>ok(req.result);req.onerror=()=>no(req.error)})
+async function asset(id,file){let store=(await storage).transaction('assets',file?'readwrite':'readonly').objectStore('assets')
+return new Promise((ok,no)=>{let r=file?store.put(file,id):store.get(id);r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
+db.portfolio??=[];db.briefFiles??=[]
+let urls=[],loading=0
+function uploadBox(type){return '<div class="uploader"><label class=upload>＋ '+['上传作品','添加需求文件','添加交付文件','上传公开资料'][type]+'<input type=file hidden multiple accept=".jpg,.jpeg,.png,.pdf,.mp4,.docx,.pptx,.xlsx,.txt,.zip" onchange="attach(this,'+type+')"></label><span class=muted>单个文件 ≤ 30 MB</span></div><div id=list'+type+' class=assets></div>'}
+function items(type){return [db.portfolio,db.briefFiles,projects[active]?.pendingFiles,pubFiles][type]||[]}
+function filesMarkup(list=[],type=-1){return list.map((v,k)=>'<div class=file><div data-media="'+v.id+'"></div><div class=row><div><b>'+esc(v.title||v.name)+'</b><div class=muted>'+esc(v.name.split('.').pop().toUpperCase())+' · '+Math.max(1,Math.round(v.size/1024))+' KB</div></div><div><button type=button onclick="downloadAsset(\''+v.id+'\')">下载</button>'+(type<0?'':'<button type=button onclick="dropFile('+type+','+k+')">移除</button>')+'</div></div>'+(v.note?'<p>'+esc(v.note)+'</p>':'')+'</div>').join('')}
+async function downloadAsset(id){let f=await asset(id);if(!f)return alert('当前设备没有此文件');let a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)}
+async function previews(){for(let el of document.querySelectorAll('[data-media]:empty')){let f=await asset(el.dataset.media);if(!el.isConnected||el.childNodes.length||!f)continue
+if(['image/jpeg','image/png','video/mp4'].includes(f.type)){let a=document.createElement(f.type==='video/mp4'?'video':'img');a.src=URL.createObjectURL(f);urls.push(a.src);a.controls=true;a.preload='metadata';el.append(a)}}}
+function refreshList(type){let el=$('#list'+type);if(el)el.innerHTML=filesMarkup(items(type),type);previews()}
+function dropFile(type,k){items(type).splice(k,1);save();refreshList(type);if(type===1)edit()}
+async function attach(el,type){let list=items(type),files=[...el.files],title=$('#workTitle')?.value.trim(),note=$('#workNote')?.value.trim()
+if(type===2)list=projects[active].pendingFiles??=[]
+loading++;el.disabled=true
+try{for(let f of files){if(f.size>30*1024*1024||!f.size||!/[.](png|jpe?g|mp4|pdf|docx|pptx|xlsx|txt|zip)$/i.test(f.name)){alert('请检查大小或格式：'+f.name);continue}
+let id=crypto.randomUUID();await asset(id,f);list.push({id,name:f.name,size:f.size,title,note});save()}
+if(el.isConnected){refreshList(type);if(type===0){$('#workTitle').value='';$('#workNote').value=''}if(type===1)edit()}}
+catch{alert('文件未能保存，请检查浏览器存储空间。')}finally{loading--;el.disabled=false;el.value=''}}
+function portfolio(){return hero(0,'','')+'<section><h2>我的作品</h2><div class=row><label>作品名称<input id=workTitle maxlength=55 placeholder="例如：读书会招募海报"></label><label>我的贡献<input id=workNote maxlength=150 placeholder="例如：负责主视觉与排版"></label></div>'+uploadBox(0)+'</section>'}
+function go(i){if(i!==6)chatOpen=false;page=i;if(i===8)pubFiles=[...db.publisher.files];if(i===6&&currentThread()&&(chatOpen||!matchMedia('(max-width:760px)').matches))seen(currentThread());if(i===2&&projects[active]){let t=db.inbox.find(x=>x.project===projects[active].id);if(t)seen(t)}urls.forEach(u=>URL.revokeObjectURL(u));urls=[]
+let menu=side?[[0,'能力档案'],[3,'我的作品'],[5,'自由匹配'],[6,'我的会话'],[2,'联合工作室']]:[[1,'发布需求'],[5,'自由匹配'],[7,'我的发布'],[8,'发布者资料'],[6,'我的会话'],[2,'联合工作室']]
+$('nav').innerHTML='<small>我的身份</small><div class=roles>'+['发布者','接单者'].map((s,k)=>btn(s,'switchRole('+k+')',side===k?'go':'')).join('')+'</div><hr>'+menu.map(([k,t])=>btn(k===6?t+(db.inbox.reduce((n,t)=>n+unread(t),0)?' · '+db.inbox.reduce((n,t)=>n+unread(t),0):''):t,k===6?'chatOpen=false;go(6)':'go('+k+')',k===page?'on':'')).join('')+'<hr>'+btn('✦ AI 助手','help(route())','aiBtn')
+$('main').innerHTML=[talent,publish,studio,portfolio,showcase,market,inbox,listings,publisherPage][i]();if(i===6&&$("#thread"))$("#thread").scrollTop=99999;if(i===5)drawCards();refreshList(({1:1,2:2,3:0,8:3})[i]??-1);scrollTo(0,0);if(i===6&&chatOpen&&matchMedia('(max-width:760px)').matches) $('.messenger').scrollIntoView()}
+function switchRole(k){side=k;localStorage.slRole=String(k);filter=0;searchTerm="";go([2,5,6].includes(page)?page:k?0:1)}
+function showcase(){return hero(4,'','')+'<section><div class=row><h2>接单者作品</h2>'+btn('发布需求','go(1)')+'</div>'+profileCard()+'</section>'}
+function profileCard(){return (db.u?'<p>'+skills[db.u.skill]+'　·　单项报价 '+money(db.u.price)+'</p>':'')+'<div class=assets>'+filesMarkup(db.portfolio)+'</div>'+(!db.portfolio.length?'<p class=muted>暂无公开作品</p>':'')}
+function route(){return page===5?2:page===6||page===2?3:page===0||page===3?0:page===4||$('#plans .cards')?2:1}
+function help(i){agent=i;let h=$('#helper');h.innerHTML='<div class=row><h2>✦ AI 助手</h2>'+btn('关闭','document.querySelector(\'#helper\').close()','')+'</div><p id=mode>'+mode()+'</p><div id=answers>'+db.ai.filter(t=>t.i===i&&t.c===JSON.stringify(ctx(i))).slice(-3).map(t=>box(esc(t.q)+'<hr>'+esc(t.a))).join('')+'</div><textarea id=query rows=3 maxlength=500>'+['我的报价能达到收入目标吗？','这份需求还缺什么？','哪个方案更适合我的预算和交期？','项目下一步该做什么？'][i]+'</textarea><details><summary>查看发送内容</summary><pre>'+esc(JSON.stringify(ctx(i),null,2))+'</pre></details><p id=answer></p>'+btn('发送','ask()');if(!h.open)h.showModal();$('#answers').scrollTop=99999}
+db.listings??=[];db.inbox??=[]
+let filter=0,threadId='',searchTerm=''
+function vipPanel(){
+ let price=localStorage.slvip3?79:39
+ return '<div class=vip><div class=row><b>接单者 VIP</b><small>模拟体验</small></div><div class=row><div><strong>¥'+price+'</strong> / 30 天 '+(price===39?'首月 · 续费 ¥79':'')+'</div>'+(vip()?'<b>有效期至 '+new Date(+localStorage.slvip3).toLocaleDateString()+'</b>':btn(price===39?'首月开通':'续费会员','buyVip()','lime'))+'</div>成交免佣　·　优先展示</div>'
+}
+function buyVip(){let price=localStorage.slvip3?79:39
+ if(vip()||!confirm('模拟体验 · ¥'+price+' 开通 30 天 VIP，续费 ¥79，不自动扣款。'))return
+ localStorage.slvip3=Date.now()+2592000000;book('VIP · ¥'+price+' / 30 天',0);showWallet();if(page===5)drawCards();if(page===1&&$('#plans .cards'))compare();if(page===2||page===0)go(page)}
+function people(){
+ let u=db.u,list=[
+ {id:'a',name:'林乔',kind:0,note:'做社团招新、讲座和展览海报。擅长信息排版，可交付印刷版和社交平台长图。',price:320,days:3},
+ {id:'b',name:'陈屿',kind:1,note:'专注活动回顾和人物短片，负责剪辑、节奏设计与字幕校对。',price:580,days:4,vip:true},
+ {id:'c',name:'周遥',kind:2,note:'从选题到推文排版，擅长把复杂的活动规则写成清晰的报名指南。',price:260,days:2},
+ {id:'d',name:'方晴',kind:0,note:'主攻品牌视觉与插画，擅长为校园市集制作系列海报。可提供两轮修改。',price:460,days:3,vip:true}]
+ if(u?.join)list.unshift({id:'mine',name:u.nick||'用户123',note:u.bio||'接受'+skills[u.skill]+'项目邀请。',kind:[2,0,1][u.skill],days:Math.ceil(db.hours[u.skill]/u.d),price:u.price,vip:vip(),works:db.portfolio})
+ return list
+}
+function gigs(){return [...db.listings,
+ {id:'q',owner:'校园读书会',title:'春季读书会招募海报',kind:0,budget:450,days:4,raw:'设计一张竖版活动海报，包含书目、讨论时间和报名流程。'},
+ {id:'w',owner:'创业社',title:'路演日回顾短片',kind:1,budget:750,days:5,raw:'从社团自制片段中剪出 30 秒竖屏回顾，保留三个项目的亮点。'},
+ {id:'e',owner:'市集筹备组',title:'摊主招募推文',kind:2,budget:300,days:3,raw:'整理摊位申请规则，完成招募文案与长图排版。'}]}
+function listGig(){if(loading||!$('#brief').reportValidity())return;edit()
+ if(risk(draft)){$('#plans').innerHTML='<section class=warn>'+risk(draft)+'</section>';return}
+ let old=db.listings.find(d=>d.title===draft.title)
+ if(old&&!confirm('已有同名需求，更新发布内容？'))return
+ db.listings=db.listings.filter(d=>d!==old);db.listings.unshift({...draft,id:old?.id||crypto.randomUUID(),owner:draft.owner,attachments:[...db.briefFiles]});save();go(7)}
+function market(){return '<section class=explore><div class=row><div><small>自由匹配</small><h2>'+(side?'找项目':'找接单者')+'</h2></div>'+btn('我的会话 · '+db.inbox.length,'go(6)','')+'</div><div class=row><label><input placeholder="'+(side?'搜索项目或发布者':'搜索昵称或技能')+'" value="'+esc(searchTerm)+'" oninput="searchTerm=this.value.trim();drawCards()"></label><label style="flex:0 0 132px"><select onchange="filter=+this.value;drawCards()">'+['全部类型','海报设计','视频剪辑','推文排版'].map((x,k)=>'<option value='+k+(k===filter?' selected':'')+'>'+x+'</option>').join('')+'</select></label></div><div class=muted>'+(side?'项目按发布时间排列 · ':'')+'含示例资料</div></section><div id=matches class=matches></div>'}
+function drawCards(){let list=(side?gigs():people()).filter(x=>(!filter||x.kind===filter-1)&&[x.title,x.name,x.owner,x.note,x.raw,kinds[x.kind],['设计','剪辑','排版'][x.kind]].join(' ').toLowerCase().includes(searchTerm.toLowerCase()))
+ if(!side)list.sort((a,b)=>Number(!!b.vip)-Number(!!a.vip))
+ $('#matches').innerHTML=list.map(card6).join('')||'<section>没有符合条件的结果</section>';previews()}
+function listings(){return '<section><div class=row><h2>我发布的项目</h2>'+btn('发布需求','go(1)')+'</div>'+db.listings.map((x,k)=>box('<b>'+esc(x.title)+'</b><p>'+esc(x.raw)+'</p><div class=row><b>'+money(x.budget)+'　·　'+x.days+' 天</b>'+btn('下架','unlist('+k+')','')+'</div>')).join('')+(db.listings.length?'':'暂无项目')+'</section>'}
+function unlist(k){db.listings.splice(k,1);save();go(7)}
+function chatWith(id){
+ let x=(side?gigs():people()).find(x=>x.id===id)
+ if(!x)return
+ let d=side?x:(db.listings.find(g=>g.kind===x.kind)||(draft.kind===x.kind?draft:{...base,owner:draft.owner||db.publisher.name,kind:x.kind,title:kinds[x.kind].split(' · ')[0]+'合作',raw:'具体交付内容与需求细节由双方沟通确认。',budget:x.price,days:x.days})),who=side?(db.u?.nick||'用户123'):x.name
+ let old=db.inbox.find(z=>!z.project&&z.title===d.title&&(z.key===id||(z.name===who&&z.owner===d.owner)))
+ if(!old){
+ let person=side?db.u:x
+ old={...d,listingId:d.id,key:id,id:crypto.randomUUID(),owner:d.owner||db.publisher.name,name:who,price:person?.price||d.budget,days:person?.days||d.days,limit:d.days,attachments:side?x.attachments:(d.attachments|| (d===draft?[...db.briefFiles]:[])),chat:[],rounds:1}
+ db.inbox.unshift(old);save()}
+ threadId=old.id;chatOpen=true;go(6)}
+const currentThread=()=>db.inbox.find(t=>t.id===threadId)||db.inbox[0]
+db.publisher??={name:draft.owner||'校园发布者',intro:'',type:'校园团队',files:[]}
+db.drafts??={}
+const sampleInfo={
+ a:[16,'书与春天','拾光放映会'],b:[28,'街角声景','毕业季短片'],c:[13,'城市漫游','创意周刊'],d:[21,'自然市集','夏日艺展'],
+ q:[7,'学生社团','每月举办共读和作者分享会，主要招募校园活动设计伙伴。'],
+ w:[12,'创新创业组织','组织模拟路演和创业交流，长期需要短片制作和活动剪辑。'],
+ e:[5,'活动团队','策划原创手作市集，负责摊主招募和校园推广。']}
+const cleanName=v=>String(v||'校园发布者').replace(/ · VIP 推荐/g,'')
+const avatar=n=>'<span class=avatar>'+esc(Array.from(n||'用')[0])+'</span>'
+const peer=t=>cleanName(side?t.owner:t.name)
+const kindLabel=k=>['海报设计','视频剪辑','推文排版'][k]
+let pubFiles=[],focusProfile=null,chatOpen=false
+function recordFor(x,isOwner=side){
+ let info=sampleInfo[x.id],name=cleanName(isOwner?x.owner:x.name)
+ let closed=projects.filter(j=>j.state==='已完成'&&cleanName(isOwner?j.owner:j.name)===name)
+ return {name,count:(info?.[0]||0)+closed.length,info,closed}
+}
+function publisherPage(){let p=db.publisher;return '<section class=editor><h2>发布者资料</h2><form onsubmit="savePublisher();return false"><div class=row><label>公开名称<input id=pubName maxlength=24 required value="'+esc(p.name)+'"></label><label>身份或组织类型<input id=pubType maxlength=25 required value="'+esc(p.type)+'"></label></div><label>介绍<textarea id=pubIntro rows=4 maxlength=350 placeholder="介绍你的团队、业务和通常需要的合作">'+esc(p.intro)+'</textarea></label><h3>公开资料</h3>'+uploadBox(3)+'<button class=go>保存资料</button> <span id=pubSaved role=status></span></form></section>'}
+function savePublisher(){let name=$('#pubName').value.trim(),intro=$('#pubIntro').value.trim(),type=$('#pubType').value.trim()
+ if(loading)return alert('请等待上传完成')
+ if(!name||!type||(!intro&&!pubFiles.length)||blocked(name+intro+type))return alert('请填写名称、类型，并提供介绍或公开文件。请勿填写敏感信息。')
+ let prev=db.publisher.name
+ db.publisher={name,intro,type,files:[...pubFiles]};draft.owner=name;db.draft3=draft
+ for(let l of db.listings)l.owner=name
+ for(let t of [...db.inbox,...projects])if(!sampleInfo[t.listingId]&&(!t.owner||t.owner===prev))t.owner=name
+ save();$('#pubSaved').textContent='已保存'}
+function card6(x){
+ let {name,count}=recordFor(x)
+ return '<button class=profileTile onclick="openProfile(\''+x.id+'\')"><span class=row><span class=who>'+avatar(name)+'<span><b>'+esc(name)+'</b><span class=caption>'+kindLabel(x.kind)+' · 成交 '+count+' 单</span></span></span><span class=chev>›</span></span>'+(side?'<b class=subject>'+esc(x.title)+'</b>':'')+'<span class=snippet>'+esc(x.note||x.raw)+'</span><span class=row><b>'+(side?'预算 ':'报价 ')+money(x.price||x.budget)+'　·　'+x.days+' 天</b><span class=visit>查看主页 →</span></span></button>'
+}
+function openProfile(id,fromChat=false){
+ let x=(side?gigs():people()).find(v=>v.id===id)
+ if(!x&&fromChat){let t=currentThread();x=side?{...t,id:t.listingId||'local'}:{id:'mine',kind:t.kind,name:peer(t),note:db.u?.bio,works:db.portfolio,price:t.price,days:t.days}}
+ if(!x)return
+ let {name,count,info,closed}=recordFor(x),p=db.publisher
+ let label=side?(info?.[1]||p.type):kindLabel(x.kind),note=side?(info?.[2]||p.intro):x.note
+ let past=closed.map(j=>'<div class=past>'+esc(j.title)+'<span>已验收</span></div>').join('')
+ let samples=!side&&info?'<div class=artgrid>'+info.slice(1).map((v,i)=>'<div class="sample art'+((x.id.charCodeAt(0)+i)%4)+'"><small>'+['POSTER','FILM','EDITORIAL'][x.kind]+'　/　0'+(i+1)+'</small><b>'+v+'</b></div>').join('')+'</div>':''
+ focusProfile=x
+ let h=$('#person')
+ h.innerHTML='<div class=row><small>'+(side?'发布者主页':'接单者主页')+(info?' · 示例':'')+'</small>'+btn('×','closeProfile()','close')+'</div><div class=identity>'+avatar(name)+'<div><h2>'+esc(name)+'</h2>'+esc(label)+'</div></div><div class=metrics><div>成交量<b>'+count+' 单</b></div><div>'+(side?'项目预算':'参考报价')+'<b>'+money(x.price||x.budget)+'</b></div><div>交付周期<b>'+x.days+' 天</b></div></div><h3>'+(side?'发布者介绍':'个人介绍')+'</h3><p>'+esc(note||'暂无介绍')+'</p>'+
+ (side?(!info?filesMarkup(p.files):'')+'<h3>'+esc(x.title)+'</h3><p>'+esc(x.raw)+'</p>'+filesMarkup(x.attachments):'<h3>历史作品</h3>'+samples+filesMarkup(x.works)+(!samples&&!x.works?.length?'<p>暂无公开作品</p>':''))+
+ (past?'<h3>近期成交</h3>'+past:'')+'<div class=sticky>'+btn(fromChat?'返回会话':'发消息',fromChat?'closeProfile()':'startConversation()')+'</div>'
+ h.showModal();h.scrollTop=0;previews()}
+function closeProfile(){$('#person').close()}
+function startConversation(){closeProfile();chatWith(focusProfile.id)}
+const jobFor=t=>projects.find(j=>j.id===t.project)
+const chatLog=t=>{let j=jobFor(t);return j?j.chat.concat(j.remote||[]):t.chat}
+function bump(t){t.updated=Date.now();db.inbox.sort((a,b)=>(b.updated||0)-(a.updated||0))}
+function unread(t){let a=chatLog(t);return a.slice(t.seen?.[side]||0).filter(m=>m.s!==side).length}
+function seen(t){t.seen??={};t.seen[side]=chatLog(t).length;save()}
+function chooseThread(i){threadId=db.inbox[i].id;chatOpen=true;go(6)}
+function chatList(){
+ let sel=currentThread()
+ return db.inbox.map((t,k)=>{let m=chatLog(t).at(-1),n=unread(t)
+ return '<button class="contact '+(sel===t?'chosen':'')+'" onclick="chooseThread('+k+')">'+avatar(peer(t))+'<span class=cbody><span class=row><b>'+esc(peer(t))+'</b><time>'+esc(m?.time?.slice(0,5)||'')+'</time></span><span class=caption>'+esc(t.title)+'</span><span class=last>'+esc(m?.text||'开始沟通')+'</span></span>'+(n?'<em>'+n+'</em>':'')+'</button>'}).join('')}
+function filterChats(q){document.querySelectorAll('.contact').forEach(el=>el.hidden=!el.textContent.toLowerCase().includes(q.trim().toLowerCase()))}
+function bubbles(t){return chatLog(t).map(m=>'<div class="bubbleRow '+(m.s===side?'sent':'')+'">'+avatar(m.s===side?'我':peer(t))+'<div><div class=bubble>'+esc(m.text)+'</div><time>'+esc(m.time)+'</time></div></div>').join('')||'<div class=empty>从项目细节聊起吧</div>'}
+function visitPeer(){let t=currentThread();openProfile(side?t.listingId:(sampleInfo[t.key]&&people().some(x=>x.id===t.key)?t.key:'mine'),true)}
+function stash(){db.drafts[currentThread().id+side]=$('#note').value;save()}
+function inbox(){
+ let t=currentThread();if(!t)return '<section class=empty><h2>我的会话</h2><p>还没有消息</p>'+btn('去自由匹配','go(5)')+'</section>'
+ let j=jobFor(t),show=chatOpen||!matchMedia('(max-width:760px)').matches
+ 
+ return '<section class="messenger '+(chatOpen?'chatOpen':'')+'"><aside><h2>我的会话</h2><input type=search placeholder="搜索联系人或项目" oninput="filterChats(this.value)"><div id=contacts>'+chatList()+'</div></aside><div class=conversation><div class=chatHead>'+btn('‹','chatOpen=false;go(6)','backChat')+'<button class=who onclick="visitPeer()">'+avatar(peer(t))+'<b>'+esc(peer(t))+'</b><span>查看主页 ›</span></button></div><div class=jobBar><div><b>'+esc(t.title)+'</b><div class=caption>'+money(t.price)+'　·　'+t.days+' 天　·　'+(j?j.state:'洽谈中')+'</div></div>'+(j?btn('进入工作室','switchJob('+projects.indexOf(j)+')',''):btn(side?'报价':'邀请合作','quotePanel()',''))+'</div><div id=thread>'+bubbles(t)+'</div><div class=composer><textarea id=note rows=2 maxlength=400 placeholder="输入消息…" oninput="stash()" onkeydown="if(event.key===\'Enter\'&&!event.shiftKey&&!event.isComposing){event.preventDefault();direct()}">'+esc(db.drafts[t.id+side]||'')+'</textarea><div class=row><button class=projectInfo onclick="quotePanel()">项目详情</button>'+btn('发送消息','direct()')+'</div></div></div></section>'}
+function quotePanel(){let t=currentThread(),h=$('#terms')
+ h.innerHTML='<div class=row><h2>'+esc(t.title)+'</h2>'+btn('×','dismissTerms()','close')+'</div><p>'+esc(t.raw)+'</p>'+filesMarkup(t.attachments)+'<p>预算 '+money(t.budget)+'　·　期限 '+t.limit+' 天</p>'+(jobFor(t)?'':'<div class=row>'+num('bid','报价（元）',t.price)+num('eta','交付天数',t.days,1,90)+'</div>'+btn(side?'提交报价':'确认并邀请接单','offer()')+'<div id=tip class=muted></div>');h.showModal();previews()}
+function dismissTerms(){$('#terms').close()}
+async function direct(){let t=currentThread(),v=$('#note').value.trim(),j=jobFor(t)
+ if(!v||blocked(v))return alert('请检查消息内容，避免私下付款或发送敏感信息。')
+ if(j?.room){try{let out=await rpc({room:j.room,text:v,side});if(out.error)throw Error(out.error);j.remote=out.chat}catch(e){return alert(e.message)}}
+ else (j||t).chat.push({s:side,text:v,time:new Date().toTimeString().slice(0,5)})
+ delete db.drafts[t.id+side];bump(t);seen(t);if(page!==6||currentThread()!==t)return
+ $('#note').value='';$('#contacts').innerHTML=chatList();$('#thread').innerHTML=bubbles(t);$('#thread').scrollTop=99999;$('#note').focus()}
+
+
+function offer(){let t=currentThread(),price=val('bid'),days=val('eta')
+ if(!$('#bid').reportValidity()||!$('#eta').reportValidity())return
+ let problem=risk(t);if(problem||price>t.budget||days>t.limit){$('#tip').textContent=problem||'请将报价和工期调整到预算及期限内。';return}
+ t.price=price;t.days=days;t.chat.push({s:side,text:(side?'报价 ':'邀请 ')+money(price)+' · '+days+' 天交付',time:new Date().toTimeString().slice(0,5)})
+ dismissTerms();bump(t);if(side){save();go(6);return}
+ t.project=crypto.randomUUID();projects.unshift({...t,id:t.project,chat:[...t.chat],events:['双方沟通','发布者邀请'],files:[],state:'待接单'});db.listings=db.listings.filter(x=>x.id!==t.listingId);active=0;save();go(2)}
+
+
+for(let j of projects){if(!db.inbox.some(t=>t.project===j.id))db.inbox.push({...j,project:j.id,id:crypto.randomUUID(),limit:j.days})}
+side=Number(localStorage.slRole==='1');go(side?0:1)
+
+
+</script></html>
